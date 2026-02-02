@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-[#1a1a1a] text-white; /* Dark theme base */
+}
